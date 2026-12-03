@@ -16,11 +16,11 @@ import pandas as pd
 
 
 def period_start(as_of: pd.Timestamp, timeframe: str) -> pd.Timestamp:
-    """Start date for a timeframe label used in the app ('12 Weeks', 'YTD', ...)."""
+    """Start date for a timeframe label used in the app ('3 Months', 'YTD', ...)."""
     if timeframe == "YTD":
         return pd.Timestamp(year=as_of.year - 1, month=12, day=31)
-    weeks = int(timeframe.split()[0])
-    return as_of - pd.Timedelta(weeks=weeks)
+    months = int(timeframe.split()[0])
+    return as_of - pd.DateOffset(months=months)
 
 
 def _price_on_or_before(s: pd.Series, when: pd.Timestamp):

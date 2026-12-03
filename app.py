@@ -107,21 +107,25 @@ if show_crumbs:
 # Compact header: level title, timeframe filter and daily toggle on ONE row.
 # Timeframe filter — PINNED SEMANTICS: changes ONLY the tail length drawn,
 # never the EMA/ROC calculation windows (quadrant positions stay consistent
-# between views). "4 Weeks" additionally offers the daily-engine toggle.
+# between views). "1 Month" additionally offers the daily-engine toggle.
 # ---------------------------------------------------------------------------
 title_col, tf_col, daily_col, set_col = st.columns([3, 3, 1.1, 1.1],
                                                   vertical_alignment="center")
 # Long level names ("Communication Services Subsectors") must stay on one line,
 # or the header grows and pushes the chart below the fold.
 title_col.markdown(f"### {node['label']}")
+# Timeframes in months. Each maps to a number of WEEKLY observations drawn as
+# the tail (a month ≈ 4.33 weeks): 1M = 4, 3M = 13, 6M = 26. YTD = since Jan 1.
+TAIL_WEEKS = {"1 Month": 4, "3 Months": 13, "6 Months": 26}
 timeframe = tf_col.radio(
     "Tail length",
-    ["12 Weeks", "26 Weeks", "YTD", "4 Weeks"],
+    ["1 Month", "3 Months", "6 Months", "YTD"],
+    index=1,                       # 3 months is the RRG default view
     horizontal=True,
     label_visibility="collapsed",  # buttons are self-explanatory; saves a line
 )
 daily_mode = False
-if timeframe == "4 Weeks":
+if timeframe == "1 Month":
     daily_mode = daily_col.toggle(
         "Daily RRG",
         help="Recomputes the whole engine on DAILY closes with the same formulas. "
@@ -159,7 +163,7 @@ chart_size = settings.radio(
     help="Laptop fits the chart and table on one screen of a typical laptop. "
     "Pick Large screen on a big monitor.",
 )
-settings.caption("The 12W / 26W / YTD / 4W buttons only change how much rotation "
+settings.caption("The 1M / 3M / 6M / YTD buttons only change how much rotation "
                  "history is drawn; the math never changes.")
 
 if settings.button("🔄 Reload data"):
@@ -208,10 +212,10 @@ ratio, momentum = calc.compute_rrg(prices, bench_series)
 if timeframe == "YTD":
     jan1 = pd.Timestamp(year=ratio.index[-1].year, month=1, day=1)
     tail_len = max(int((ratio.index >= jan1).sum()), 2)
-elif timeframe == "4 Weeks":
-    tail_len = 20 if daily_mode else 4  # 4 weeks ~ 20 trading days
+elif daily_mode:
+    tail_len = 21  # 1 month ≈ 21 trading days
 else:
-    tail_len = int(timeframe.split()[0])
+    tail_len = TAIL_WEEKS[timeframe]
 
 # ---------------------------------------------------------------------------
 # Main chart: X = RS-Ratio, Y = RS-Momentum, axes cross at (100,100),
@@ -354,6 +358,10 @@ for i, (t, xy) in enumerate(plotted):
         x=hx, y=hy, yshift=_place_label(hx, hy, t), text=f"<b>{t}</b>",
         showarrow=False, font=dict(color="white", size=12),
         bgcolor="rgba(20,20,20,0.78)", bordercolor=color, borderwidth=1.5, borderpad=2,
+        # name tags this label as belonging to ticker t, so the hover-focus
+        # script can dim/brighten it with its line; captureevents lets the
+        # mouse hovering the label itself trigger the focus too.
+        name=f"lbl:{t}", captureevents=True,
     )
     # Direction arrow: consecutive weekly points sit almost on top of each
     # other, so an arrow BETWEEN them is invisible. Instead, project a short
@@ -372,6 +380,7 @@ for i, (t, xy) in enumerate(plotted):
                 xref="x", yref="y", axref="x", ayref="y",
                 showarrow=True, arrowhead=3, arrowsize=1.5, arrowwidth=1.4,
                 arrowcolor=color, standoff=0, startstandoff=9, text="",
+                name=f"arr:{t}",
             )
 
 fig.update_layout(
@@ -393,8 +402,9 @@ engine_label = "Daily RRG (short-term)" if daily_mode else "Weekly RRG"
 fig.add_annotation(
     xref="paper", yref="paper", x=0, y=1, xanchor="left", yanchor="bottom", yshift=4,
     showarrow=False, font=dict(size=11, color="#8a8f98"),
-    text=(f"{engine_label} vs <b>{benchmark}</b> · {tail_len}-"
-          f"{'day' if daily_mode else 'week'} tails · data through {as_of:%b %d, %Y} close"),
+    text=(f"{engine_label} vs <b>{benchmark}</b> · "
+          f"{'YTD' if timeframe == 'YTD' else timeframe.split()[0] + '-month'} tails · "
+          f"data through {as_of:%b %d, %Y} close · hover a sector to focus on it"),
 )
 
 # on_select="rerun": clicking a dot reruns the script with the selection so we
@@ -406,21 +416,63 @@ event = chart_col.plotly_chart(
     key=f"chart_{node_key}_{timeframe}_{daily_mode}",
 )
 
-# Click-to-drill bridge: plotly.js fires plotly_click on a dot but does not
-# reliably promote it to a *selection*, and Streamlit's on_select only reruns
-# on selections — so re-emit each click as plotly_selected. Re-checks every
-# half second because Streamlit can replace the chart element on any rerun.
+# Browser-side helpers, attached once per chart element (re-checked every half
+# second because Streamlit can replace the chart on any rerun):
+#  1. Click-to-drill bridge: plotly.js fires plotly_click on a dot but does not
+#     reliably promote it to a *selection*, and Streamlit's on_select only
+#     reruns on selections — so re-emit each click as plotly_selected.
+#  2. Hover focus: while the mouse is over a sector's line, dot or label, that
+#     sector stays bright (thicker line) and every other sector fades, so one
+#     rotation can be read even in a crowded YTD chart. Only CSS opacity and
+#     stroke width are touched — never the layout, so the axes can't change.
 import streamlit.components.v1 as components  # noqa: E402 — used only for this shim
 
 with chart_col:
     components.html(
         """
         <script>
+        const FADE = '0.12';
+        // ticker = null restores everything; otherwise fade all but `ticker`.
+        const focus = (gd, ticker) => {
+            gd.querySelectorAll('g.scatterlayer g.trace').forEach((g, i) => {
+                const name = gd.data[i] && gd.data[i].name;
+                const on = ticker === null || name === ticker;
+                g.style.transition = 'opacity 120ms';
+                g.style.opacity = on ? '' : FADE;
+                const line = g.querySelector('path.js-line');
+                if (line) line.style.strokeWidth = (ticker !== null && on) ? '3.5px' : '';
+            });
+            // Labels and arrows carry name "lbl:XLK" / "arr:XLK" from Python.
+            gd.querySelectorAll('g.annotation').forEach((a) => {
+                const ann = (gd.layout.annotations || [])[+a.getAttribute('data-index')];
+                const nm = ann && ann.name;
+                if (!nm || !/^(lbl|arr):/.test(nm)) return;   // quadrant titles stay
+                a.style.transition = 'opacity 120ms';
+                a.style.opacity = (ticker === null || nm.slice(4) === ticker) ? '' : FADE;
+            });
+        };
         const tick = () => {
             const gd = window.parent.document.querySelector('.js-plotly-plot');
             if (!gd || !gd.on || gd.__rrgBridge) return;
             gd.__rrgBridge = true;
             gd.on('plotly_click', (d) => gd.emit('plotly_selected', { points: d.points }));
+            gd.on('plotly_hover', (d) => {
+                const p = d.points && d.points[0];
+                if (p && p.data && p.data.name) focus(gd, p.data.name);
+            });
+            gd.on('plotly_unhover', () => focus(gd, null));
+            // Hovering a ticker's label box focuses it too.
+            gd.addEventListener('mouseover', (e) => {
+                const a = e.target.closest && e.target.closest('g.annotation');
+                if (!a) return;
+                const ann = (gd.layout.annotations || [])[+a.getAttribute('data-index')];
+                if (ann && ann.name && ann.name.startsWith('lbl:')) focus(gd, ann.name.slice(4));
+            });
+            gd.addEventListener('mouseout', (e) => {
+                const a = e.target.closest && e.target.closest('g.annotation');
+                if (a && !(e.relatedTarget && a.contains(e.relatedTarget))) focus(gd, null);
+            });
+            gd.addEventListener('mouseleave', () => focus(gd, null));
         };
         setInterval(tick, 500);
         tick();
