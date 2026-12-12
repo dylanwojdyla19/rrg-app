@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11 11:41",
-  "as_of": "2026-12-10",
+  "generated_at_utc": "2026-12-12 11:56",
+  "as_of": "2026-12-11",
   "tickers": 432,
   "fetch_failures": {},
   "holdings_failures": {},
   "carried_forward_from_previous_snapshot": [],
   "level_errors": {},
   "history_rows_written": 300,
-  "history_rows_total": 32569,
+  "history_rows_total": 32869,
   "backfilled": false
 }
