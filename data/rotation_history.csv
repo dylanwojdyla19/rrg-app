@@ -33693,7 +33693,7 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-16,stk_xlp,XLP,PEP,99.2404,101.4812,Improving,daily
 2026-12-16,stk_xlp,XLP,PG,102.7588,99.4593,Weakening,daily
 2026-12-16,stk_xlp,XLP,PM,97.7887,96.5229,Lagging,daily
-2026-12-16,stk_xlp,XLP,WMT,99.8088,100.8561,Improving,daily
+2026-12-16,stk_xlp,XLP,WMT,99.8088,100.8562,Improving,daily
 2026-12-16,stk_xlre,XLRE,AMT,102.0483,98.6333,Weakening,daily
 2026-12-16,stk_xlre,XLRE,CCI,102.1556,101.0471,Leading,daily
 2026-12-16,stk_xlre,XLRE,DLR,98.0387,98.6880,Lagging,daily
@@ -33708,7 +33708,7 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-16,stk_xlu,XLU,CEG,99.7991,99.1795,Lagging,daily
 2026-12-16,stk_xlu,XLU,D,99.8943,99.6306,Lagging,daily
 2026-12-16,stk_xlu,XLU,DUK,102.0755,100.3843,Leading,daily
-2026-12-16,stk_xlu,XLU,EXC,101.3500,100.8195,Leading,daily
+2026-12-16,stk_xlu,XLU,EXC,101.3501,100.8195,Leading,daily
 2026-12-16,stk_xlu,XLU,NEE,99.1010,102.7570,Improving,daily
 2026-12-16,stk_xlu,XLU,SO,101.5681,100.2969,Leading,daily
 2026-12-16,stk_xlu,XLU,SRE,98.0691,100.3247,Improving,daily
@@ -33732,7 +33732,7 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-16,stk_xph,XPH,LLY,101.6165,100.8531,Leading,daily
 2026-12-16,stk_xph,XPH,MRK,99.5928,98.7652,Lagging,daily
 2026-12-16,stk_xph,XPH,PFE,100.7359,99.4223,Weakening,daily
-2026-12-16,stk_xph,XPH,VTRS,100.6206,100.3295,Leading,daily
+2026-12-16,stk_xph,XPH,VTRS,100.6205,100.3295,Leading,daily
 2026-12-16,stk_xph,XPH,ZTS,101.4719,100.8794,Leading,daily
 2026-12-16,stk_xrt,XRT,ANF,101.5824,99.4079,Weakening,daily
 2026-12-16,stk_xrt,XRT,BBY,101.0405,99.4773,Weakening,daily
