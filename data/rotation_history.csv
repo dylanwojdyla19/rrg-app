@@ -34683,7 +34683,7 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-24,stk_cibr,CIBR,CRWD,99.6160,99.0238,Lagging,daily
 2026-12-24,stk_cibr,CIBR,CSCO,98.8621,101.2415,Improving,daily
 2026-12-24,stk_cibr,CIBR,FTNT,99.4484,99.0445,Lagging,daily
-2026-12-24,stk_cibr,CIBR,GEN,101.3292,101.6674,Leading,daily
+2026-12-24,stk_cibr,CIBR,GEN,101.3292,101.6675,Leading,daily
 2026-12-24,stk_cibr,CIBR,OKTA,100.6547,98.6672,Weakening,daily
 2026-12-24,stk_cibr,CIBR,PANW,100.6071,100.0296,Leading,daily
 2026-12-24,stk_cibr,CIBR,QLYS,101.2045,99.9778,Weakening,daily
@@ -34789,7 +34789,7 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-24,stk_kbe,KBE,BAC,98.9758,100.0308,Improving,daily
 2026-12-24,stk_kbe,KBE,C,98.5328,100.5531,Improving,daily
 2026-12-24,stk_kbe,KBE,FITB,99.1227,100.6251,Improving,daily
-2026-12-24,stk_kbe,KBE,HBAN,99.0822,100.0869,Improving,daily
+2026-12-24,stk_kbe,KBE,HBAN,99.0822,100.0868,Improving,daily
 2026-12-24,stk_kbe,KBE,JPM,101.1054,99.8870,Weakening,daily
 2026-12-24,stk_kbe,KBE,PNC,98.6574,100.1589,Improving,daily
 2026-12-24,stk_kbe,KBE,RF,98.7022,101.2920,Improving,daily
