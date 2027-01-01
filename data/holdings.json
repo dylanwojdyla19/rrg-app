@@ -1,6 +1,6 @@
 {
  "CIBR": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "PANW",
@@ -55,7 +55,7 @@
   ]
  },
  "COPX": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "BOL.ST",
@@ -110,62 +110,62 @@
   ]
  },
  "GDX": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "AEM.TO",
     "name": "Agnico Eagle Mines Ltd",
-    "weight": 0.115859
+    "weight": 0.114777
    },
    {
     "ticker": "NEM",
     "name": "Newmont Corp",
-    "weight": 0.114358
+    "weight": 0.114107
    },
    {
     "ticker": "ABX.TO",
     "name": "Barrick Mining Corp",
-    "weight": 0.079319
+    "weight": 0.078306
    },
    {
     "ticker": "FNV.TO",
     "name": "Franco-Nevada Corp",
-    "weight": 0.061779
+    "weight": 0.062201
    },
    {
     "ticker": "WPM.TO",
     "name": "Wheaton Precious Metals Corp",
-    "weight": 0.060429
+    "weight": 0.060196
    },
    {
     "ticker": "AU",
     "name": "Anglogold Ashanti PLC",
-    "weight": 0.047746
+    "weight": 0.04668
    },
    {
     "ticker": "GFI",
     "name": "Gold Fields Ltd ADR",
-    "weight": 0.04261
+    "weight": 0.042098
    },
    {
     "ticker": "K.TO",
     "name": "Kinross Gold Corp",
-    "weight": 0.03504
+    "weight": 0.034965
    },
    {
     "ticker": "NST.AX",
     "name": "Northern Star Resources Ltd",
-    "weight": 0.029808
+    "weight": 0.030459
    },
    {
     "ticker": "RGLD",
     "name": "Royal Gold Inc",
-    "weight": 0.02389
+    "weight": 0.024062
    }
   ]
  },
  "IAI": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "GS",
@@ -220,7 +220,7 @@
   ]
  },
  "IBB": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "GILD",
@@ -275,7 +275,7 @@
   ]
  },
  "IGV": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "PANW",
@@ -330,7 +330,7 @@
   ]
  },
  "IHI": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "ABT",
@@ -385,7 +385,7 @@
   ]
  },
  "ITA": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "GE",
@@ -440,7 +440,7 @@
   ]
  },
  "ITB": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "DHI",
@@ -495,7 +495,7 @@
   ]
  },
  "IYT": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "UNP",
@@ -550,7 +550,7 @@
   ]
  },
  "IYZ": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "CSCO",
@@ -605,7 +605,7 @@
   ]
  },
  "KBE": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "CBC",
@@ -660,7 +660,7 @@
   ]
  },
  "KIE": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "RYAN",
@@ -715,7 +715,7 @@
   ]
  },
  "LIT": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "RIO",
@@ -770,62 +770,62 @@
   ]
  },
  "OIH": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "SLB",
     "name": "SLB Ltd",
-    "weight": 0.209468
+    "weight": 0.207363
    },
    {
     "ticker": "BKR",
     "name": "Baker Hughes Co Class A",
-    "weight": 0.107016
+    "weight": 0.10731
    },
    {
     "ticker": "HAL",
     "name": "Halliburton Co",
-    "weight": 0.067624
+    "weight": 0.067319
    },
    {
     "ticker": "FTI",
     "name": "TechnipFMC PLC",
-    "weight": 0.0621
+    "weight": 0.062307
    },
    {
     "ticker": "TS",
     "name": "Tenaris SA ADR",
-    "weight": 0.059268
-   },
-   {
-    "ticker": "RIG",
-    "name": "Transocean Ltd",
-    "weight": 0.049158
+    "weight": 0.059398
    },
    {
     "ticker": "SEI",
     "name": "Solaris Energy Infrastructure Inc Class A",
-    "weight": 0.04873
+    "weight": 0.050898
+   },
+   {
+    "ticker": "RIG",
+    "name": "Transocean Ltd",
+    "weight": 0.047918
    },
    {
     "ticker": "WFRD",
     "name": "Weatherford International Corp Ordinary Shares - New",
-    "weight": 0.04695
-   },
-   {
-    "ticker": "NOV",
-    "name": "NOV Inc",
-    "weight": 0.040451
+    "weight": 0.046163
    },
    {
     "ticker": "NE",
     "name": "Noble Corp PLC Class A",
-    "weight": 0.039698
+    "weight": 0.040307
+   },
+   {
+    "ticker": "NOV",
+    "name": "NOV Inc",
+    "weight": 0.039999
    }
   ]
  },
  "PAVE": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "FAST",
@@ -880,7 +880,7 @@
   ]
  },
  "PEJ": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "MAR",
@@ -935,7 +935,7 @@
   ]
  },
  "SKYY": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "P",
@@ -990,62 +990,62 @@
   ]
  },
  "SMH": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "NVDA",
     "name": "NVIDIA Corp",
-    "weight": 0.176728
+    "weight": 0.175336
    },
    {
     "ticker": "TSM",
     "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-    "weight": 0.09915
+    "weight": 0.100344
    },
    {
     "ticker": "AVGO",
     "name": "Broadcom Inc",
-    "weight": 0.064089
+    "weight": 0.065128
    },
    {
     "ticker": "TXN",
     "name": "Texas Instruments Inc",
-    "weight": 0.06362
+    "weight": 0.062839
    },
    {
     "ticker": "AMD",
     "name": "Advanced Micro Devices Inc",
-    "weight": 0.053499
-   },
-   {
-    "ticker": "QCOM",
-    "name": "Qualcomm Inc",
-    "weight": 0.050248
+    "weight": 0.052761
    },
    {
     "ticker": "ADI",
     "name": "Analog Devices Inc",
-    "weight": 0.048989
+    "weight": 0.048622
+   },
+   {
+    "ticker": "QCOM",
+    "name": "Qualcomm Inc",
+    "weight": 0.046836
    },
    {
     "ticker": "KLAC",
     "name": "KLA Corp",
-    "weight": 0.045472
+    "weight": 0.04612
    },
    {
     "ticker": "ASML",
     "name": "ASML Holding NV ADR",
-    "weight": 0.045304
+    "weight": 0.044017
    },
    {
     "ticker": "MU",
     "name": "Micron Technology Inc",
-    "weight": 0.041335
+    "weight": 0.043176
    }
   ]
  },
  "SOCL": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "META",
@@ -1100,7 +1100,7 @@
   ]
  },
  "SPY": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "AAPL",
@@ -1155,7 +1155,7 @@
   ]
  },
  "TAN": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "NXT",
@@ -1210,7 +1210,7 @@
   ]
  },
  "XLB": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "LIN",
@@ -1265,7 +1265,7 @@
   ]
  },
  "XLC": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "META",
@@ -1320,7 +1320,7 @@
   ]
  },
  "XLE": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "XOM",
@@ -1375,7 +1375,7 @@
   ]
  },
  "XLF": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "BRK-B",
@@ -1430,7 +1430,7 @@
   ]
  },
  "XLI": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "GE",
@@ -1485,7 +1485,7 @@
   ]
  },
  "XLK": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "AAPL",
@@ -1540,7 +1540,7 @@
   ]
  },
  "XLP": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "WMT",
@@ -1595,7 +1595,7 @@
   ]
  },
  "XLRE": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "WELL",
@@ -1650,7 +1650,7 @@
   ]
  },
  "XLU": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "NEE",
@@ -1705,7 +1705,7 @@
   ]
  },
  "XLV": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "LLY",
@@ -1760,7 +1760,7 @@
   ]
  },
  "XLY": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "AMZN",
@@ -1815,7 +1815,7 @@
   ]
  },
  "XOP": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "RRC",
@@ -1870,7 +1870,7 @@
   ]
  },
  "XPH": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "XERS",
@@ -1925,7 +1925,7 @@
   ]
  },
  "XRT": {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "holdings": [
    {
     "ticker": "KSS",
