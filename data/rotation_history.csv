@@ -35913,7 +35913,7 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-31,stk_iai,IAI,GS,98.1696,101.2401,Improving,daily
 2026-12-31,stk_iai,IAI,HOOD,99.1091,98.8480,Lagging,daily
 2026-12-31,stk_iai,IAI,IBKR,98.5236,100.1609,Improving,daily
-2026-12-31,stk_iai,IAI,ICE,102.0726,99.6175,Weakening,daily
+2026-12-31,stk_iai,IAI,ICE,102.0726,99.6174,Weakening,daily
 2026-12-31,stk_iai,IAI,MS,97.9250,101.2583,Improving,daily
 2026-12-31,stk_iai,IAI,NDAQ,102.4974,99.2370,Weakening,daily
 2026-12-31,stk_iai,IAI,SCHW,100.1709,100.1264,Leading,daily
@@ -35926,7 +35926,7 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-31,stk_ibb,IBB,NBIX,100.1109,100.8653,Leading,daily
 2026-12-31,stk_ibb,IBB,REGN,101.9659,101.6002,Leading,daily
 2026-12-31,stk_ibb,IBB,UTHR,99.2652,100.5371,Improving,daily
-2026-12-31,stk_ibb,IBB,VRTX,99.8064,97.6112,Lagging,daily
+2026-12-31,stk_ibb,IBB,VRTX,99.8064,97.6113,Lagging,daily
 2026-12-31,stk_igv,IGV,ADBE,98.7169,99.5295,Lagging,daily
 2026-12-31,stk_igv,IGV,CDNS,98.6004,100.4182,Improving,daily
 2026-12-31,stk_igv,IGV,CRM,98.2744,98.0197,Lagging,daily
@@ -35994,13 +35994,13 @@ date,level,benchmark,ticker,rs_ratio,rs_momentum,quadrant,kind
 2026-12-31,stk_kbe,KBE,PNC,98.9331,100.4973,Improving,daily
 2026-12-31,stk_kbe,KBE,RF,98.8008,101.2044,Improving,daily
 2026-12-31,stk_kbe,KBE,TFC,100.0312,101.4758,Leading,daily
-2026-12-31,stk_kbe,KBE,USB,99.1950,100.5485,Improving,daily
+2026-12-31,stk_kbe,KBE,USB,99.1950,100.5486,Improving,daily
 2026-12-31,stk_kbe,KBE,WFC,101.6995,101.0511,Leading,daily
 2026-12-31,stk_kie,KIE,AFL,99.2165,100.5843,Improving,daily
 2026-12-31,stk_kie,KIE,AIG,100.4657,99.9796,Weakening,daily
 2026-12-31,stk_kie,KIE,ALL,100.6691,100.4581,Leading,daily
 2026-12-31,stk_kie,KIE,CB,99.9383,100.8258,Improving,daily
-2026-12-31,stk_kie,KIE,CINF,100.3066,101.2705,Leading,daily
+2026-12-31,stk_kie,KIE,CINF,100.3065,101.2705,Leading,daily
 2026-12-31,stk_kie,KIE,HIG,99.1263,100.3406,Improving,daily
 2026-12-31,stk_kie,KIE,MET,99.4929,98.8748,Lagging,daily
 2026-12-31,stk_kie,KIE,PGR,102.0967,99.1413,Weakening,daily
